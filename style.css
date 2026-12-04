@@ -1,0 +1,95 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 760px;
+  margin: 32px auto;
+  padding: 0 16px;
+  color: #1f2933;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 18px;
+  margin-top: 28px;
+}
+
+.costo {
+  margin-bottom: 20px;
+}
+
+.costo input {
+  font-size: 16px;
+  padding: 6px 8px;
+  width: 160px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #d9e2ec;
+  text-align: right;
+}
+
+th:first-child,
+td:first-child {
+  text-align: left;
+}
+
+th {
+  background: #f0f4f8;
+  font-size: 14px;
+}
+
+td.debe {
+  color: #b42318;
+  font-weight: 600;
+}
+
+#form-pago {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#form-pago select,
+#form-pago input,
+#form-pago button {
+  font-size: 16px;
+  padding: 8px 10px;
+}
+
+#form-pago button {
+  cursor: pointer;
+}
+
+.resumen {
+  margin-top: 24px;
+  padding: 16px;
+  background: #f0f4f8;
+  border-radius: 8px;
+  line-height: 1.8;
+}
+
+.resumen strong {
+  color: #102a43;
+}
+
+.historial {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.historial li {
+  padding: 6px 0;
+  border-bottom: 1px solid #d9e2ec;
+  font-size: 15px;
+}

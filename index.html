@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuotas del viaje de egresados</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Cuotas del viaje de egresados</h1>
+
+  <section class="costo">
+    <label for="costo">Costo del viaje por alumno:</label>
+    <input id="costo" type="number" min="0" step="1000" value="120000">
+  </section>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Alumno</th>
+        <th>Debe</th>
+        <th>Pagado</th>
+        <th>Saldo</th>
+        <th>Estado</th>
+      </tr>
+    </thead>
+    <tbody id="tabla"></tbody>
+  </table>
+
+  <h2>Registrar un pago</h2>
+  <form id="form-pago">
+    <select id="alumno"></select>
+    <input id="monto" type="number" min="0" step="1000" placeholder="Monto" required>
+    <button type="submit">Registrar pago</button>
+  </form>
+
+  <section id="resumen" class="resumen"></section>
+
+  <h2>Pagos registrados</h2>
+  <ul id="historial" class="historial"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
